@@ -1,0 +1,10 @@
+{
+    "name": "node-red-project",
+    "description": "A Node-RED Project",
+    "version": "0.0.1",
+    "private": true,
+    "dependencies": {
+        "node-red-contrib-buffer-parser": "~3.2.2",
+        "node-red-contrib-s7": "~3.1.1"
+    }
+}

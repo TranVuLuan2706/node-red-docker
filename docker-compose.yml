@@ -1,0 +1,19 @@
+version: "3.7"
+
+services:
+  node-red:
+    image: nodered/node-red:4.1
+    container_name: node-red
+    environment:
+      - TZ=Asia/Ho_Chi_Minh
+    ports:
+      - "1880:1880"
+    volumes:
+      - ./node-red-data:/data
+    restart: unless-stopped
+    networks:
+      - node-red-net
+
+networks:
+  node-red-net:
+    driver: bridge
